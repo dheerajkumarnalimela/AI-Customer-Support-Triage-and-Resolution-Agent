@@ -1,0 +1,45 @@
+ticket_text,customer_id,expected_category,expected_urgency,expected_action
+"I was charged twice for the same order and need this fixed urgently",CUST-1001,Billing,High,Escalate to Billing Team
+"There is a duplicate charge on my card",CUST-1001,Billing,High,Escalate to Billing Team
+"My invoice has the wrong company name",CUST-1005,Billing,Low,Resolve
+"Why is there an extra fee on this month's bill?",CUST-1002,Billing,Low,Resolve
+"The payment failed even though my card works",CUST-1002,Billing,High,Escalate to Billing Team
+"Please refund the headset I purchased last week",CUST-1001,Refund,Medium,Resolve
+"I want my money back for this order",CUST-1003,Refund,Low,Resolve
+"Can I get a refund after 45 days?",CUST-1003,Refund,Medium,Resolve
+"The refund has not appeared and I am frustrated",CUST-1001,Refund,Medium,Resolve
+"Please reimburse me for the defective item",CUST-1005,Refund,Low,Resolve
+"My package has not arrived and it is late",CUST-1002,Delivery,Medium,Escalate to Shipping Team
+"Where is my shipment?",CUST-1002,Delivery,Low,Escalate to Shipping Team
+"Tracking says delivered but the package is missing",CUST-1001,Delivery,Medium,Resolve
+"The courier is seven days overdue",CUST-1002,Delivery,High,Escalate to Shipping Team
+"When will order ORD-502 arrive?",CUST-1002,Delivery,Low,Escalate to Shipping Team
+"I forgot my password and need a reset",CUST-1004,Account Access,Medium,Resolve
+"I can't log in and my account is locked",CUST-1004,Account Access,High,Resolve
+"My account may have been hacked",CUST-1004,Account Access,Critical,Escalate to Account Team
+"The verification code never arrives",CUST-1004,Account Access,Low,Resolve
+"Someone changed my recovery email",CUST-1004,Account Access,Critical,Escalate to Account Team
+"Please cancel my subscription",CUST-1003,Cancellation,Medium,Resolve
+"I want to unsubscribe before renewal",CUST-1003,Cancellation,Low,Resolve
+"Stop my subscription immediately",CUST-1002,Cancellation,High,Resolve
+"How do I cancel the trial?",CUST-1004,Cancellation,Medium,Resolve
+"I cancelled but was renewed anyway",CUST-1003,Cancellation,Medium,Resolve
+"The product arrived broken",CUST-1005,Product Issue,Medium,Resolve
+"My keyboard has a defective key",CUST-1003,Product Issue,Low,Resolve
+"The box is missing a part",CUST-1005,Product Issue,Medium,Resolve
+"The device gets dangerously hot and feels unsafe",CUST-1005,Product Issue,Critical,Escalate to Human
+"I need a replacement for a damaged item",CUST-1005,Product Issue,Low,Resolve
+"The app crashes whenever I upload a file",CUST-1005,Technical Support,Low,Resolve
+"I keep seeing error code 500",CUST-1005,Technical Support,Low,Resolve
+"Sync failed and I need this urgently",CUST-1005,Technical Support,High,Escalate to Technical Team
+"The website is stuck loading",CUST-1005,Technical Support,Low,Resolve
+"The app deleted my data",CUST-1005,Technical Support,Critical,Escalate to Technical Team
+"This service is absolutely terrible and unacceptable",CUST-1002,Complaint,Low,Escalate to Human
+"I am disappointed with your support service",CUST-1002,Complaint,Low,Resolve
+"I want to speak to a manager about my complaint",CUST-1002,Complaint,Low,Resolve
+"What plans are available?",CUST-1004,General Question,Low,Resolve
+"How can I update my profile information?",CUST-1004,General Question,Low,Resolve
+"The replacement device still crashes every morning",CUST-1005,Technical Support,Low,Resolve
+"I cannot access the tracking page for my shipment",CUST-1002,Delivery,Medium,Escalate to Shipping Team
+"Where can I find the receipt for my subscription?",CUST-1001,Billing,Low,Resolve
+"I cancelled last month but another payment appeared today",CUST-1003,Billing,Medium,Resolve

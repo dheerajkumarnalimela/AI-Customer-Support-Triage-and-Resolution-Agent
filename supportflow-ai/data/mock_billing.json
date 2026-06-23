@@ -1,0 +1,7 @@
+[
+  {"charge_id":"CHG-8001","customer_id":"CUST-1001","posted_days_ago":11,"amount":89.00,"currency":"USD","status":"settled","merchant_descriptor":"SUPPORTFLOW STORE","duplicate_group":"DUP-41"},
+  {"charge_id":"CHG-8002","customer_id":"CUST-1001","posted_days_ago":11,"amount":89.00,"currency":"USD","status":"settled","merchant_descriptor":"SUPPORTFLOW STORE","duplicate_group":"DUP-41"},
+  {"charge_id":"CHG-8003","customer_id":"CUST-1002","posted_days_ago":5,"amount":42.50,"currency":"USD","status":"settled","merchant_descriptor":"SUPPORTFLOW STORE","duplicate_group":null},
+  {"charge_id":"CHG-8004","customer_id":"CUST-1005","posted_days_ago":16,"amount":350.00,"currency":"USD","status":"settled","merchant_descriptor":"SUPPORTFLOW STORE","duplicate_group":null}
+]
+

@@ -1,0 +1,8 @@
+[
+  {"subscription_id":"SUB-201","customer_id":"CUST-1001","plan":"Pro","status":"active","auto_renew":true,"renewal_in_days":116},
+  {"subscription_id":"SUB-202","customer_id":"CUST-1002","plan":"Basic","status":"active","auto_renew":true,"renewal_in_days":42},
+  {"subscription_id":"SUB-203","customer_id":"CUST-1003","plan":"Pro","status":"cancelled","auto_renew":false,"renewal_in_days":null},
+  {"subscription_id":"SUB-204","customer_id":"CUST-1004","plan":"Trial","status":"trial","auto_renew":true,"renewal_in_days":10},
+  {"subscription_id":"SUB-205","customer_id":"CUST-1005","plan":"Enterprise","status":"active","auto_renew":true,"renewal_in_days":203}
+]
+

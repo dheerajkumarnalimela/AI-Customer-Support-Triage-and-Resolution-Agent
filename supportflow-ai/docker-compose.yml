@@ -1,0 +1,14 @@
+services:
+  supportflow:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      SUPPORTFLOW_DB_PATH: /app/runtime/supportflow.db
+      SUPPORTFLOW_LOG_LEVEL: INFO
+    volumes:
+      - supportflow-data:/app/runtime
+
+volumes:
+  supportflow-data:
+

@@ -1,0 +1,7 @@
+[
+  {"order_id":"ORD-501","customer_id":"CUST-1001","purchase_age_days":11,"status":"delivered","amount":89.00,"currency":"USD","item":"Wireless headset","carrier":"ParcelPost","tracking":"TRK501","delay_days":0},
+  {"order_id":"ORD-502","customer_id":"CUST-1002","purchase_age_days":9,"status":"in_transit","amount":42.50,"currency":"USD","item":"USB-C hub","carrier":"ParcelPost","tracking":"TRK502","delay_days":5},
+  {"order_id":"ORD-503","customer_id":"CUST-1003","purchase_age_days":51,"status":"delivered","amount":120.00,"currency":"EUR","item":"Mechanical keyboard","carrier":"EuroShip","tracking":"TRK503","delay_days":0},
+  {"order_id":"ORD-504","customer_id":"CUST-1004","purchase_age_days":2,"status":"processing","amount":29.99,"currency":"USD","item":"Laptop stand","carrier":null,"tracking":null,"delay_days":0},
+  {"order_id":"ORD-505","customer_id":"CUST-1005","purchase_age_days":16,"status":"delivered","amount":350.00,"currency":"USD","item":"Conference camera","carrier":"ParcelPost","tracking":"TRK505","delay_days":0}
+]

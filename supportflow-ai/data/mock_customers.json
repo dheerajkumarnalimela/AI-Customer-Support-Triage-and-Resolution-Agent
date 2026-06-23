@@ -1,0 +1,8 @@
+[
+  {"customer_id":"CUST-1001","name":"Avery Chen","region":"US-West","support_plan":"Premium","account_status":"active","customer_since_year":2022},
+  {"customer_id":"CUST-1002","name":"Jordan Rivera","region":"US-Central","support_plan":"Standard","account_status":"active","customer_since_year":2024},
+  {"customer_id":"CUST-1003","name":"Sam Okafor","region":"EU-West","support_plan":"Premium","account_status":"active","customer_since_year":2021},
+  {"customer_id":"CUST-1004","name":"Mina Patel","region":"AP-South","support_plan":"Standard","account_status":"trial","customer_since_year":2026},
+  {"customer_id":"CUST-1005","name":"Noah Williams","region":"US-East","support_plan":"Enterprise","account_status":"active","customer_since_year":2020}
+]
+
